@@ -21,6 +21,7 @@ mobility, and semiconductor band gap energy.
 | [Experimental_Runs](Experimental_Runs/) | Measurements collected by our experimental group | 6 |
 | [Supplementary_Runs](Supplementary_Runs/) | Additional measurements provided by another experimental group with permission | 7 |
 | [Preliminary_Test_Runs](Preliminary_Test_Runs/) | Preliminary measurements used to investigate experimental operating conditions | 2 |
+| [Magnetic_Field_Sweep](Magnetic_Field_Sweep/) | Measurements acquired under varying magnetic field strengths to investigate field-dependent electrical transport | 19 |
 
 ## Data Format
 
