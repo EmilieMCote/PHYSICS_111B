@@ -28,7 +28,7 @@ energy-level splitting.
 
 | Property | Description |
 |---|---|
-| File format | BMP |
+| File format | BMP and FITS |
 | Image dimensions | 640 × 480 pixels |
 | Color mode | 8-bit grayscale |
 | Pixels per image | 307,200 |
@@ -69,6 +69,30 @@ plt.colorbar(label="Pixel intensity")
 plt.title("Fabry–Pérot Interference Fringes")
 plt.show()
 ```
+## FITS Image Data
+
+Additional helium interferometric images are provided in the
+Flexible Image Transport System (FITS) format, generated using
+ImageJ.
+
+These images support the computational investigation of the
+Zeeman effect, including comparisons of interference patterns
+with and without an applied magnetic field, radial intensity
+profile extraction, and interference fringe analysis.
+
+The FITS images can be loaded directly using Astropy:
+
+```python
+from pathlib import Path
+from astropy.io import fits
+
+image_dir = Path("Data") / "Interferometer_Images"
+image = fits.getdata(image_dir / "ZeemanHe.fits")
+```
+
+Original acquisition filenames and experimental configuration
+labels have been retained.
+
 
 ## Computational Applications
 
