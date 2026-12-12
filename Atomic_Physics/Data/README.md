@@ -7,7 +7,7 @@ California, Berkeley.
 
 ## Mercury and Hydrogen Spectroscopy
 
-The `2022_Data/` directory contains original emission spectra
+The `Emission_Spectra/` directory contains original emission spectra
 acquired using a diffraction-grating monochromator,
 photomultiplier tube, and LabVIEW data acquisition software.
 
@@ -65,7 +65,7 @@ loaded using Pandas:
 from pathlib import Path
 import pandas as pd
 
-data_dir = Path("Data") / "2022_Data"
+data_dir = Path("Data") / "Emission_Spectra"
 
 mercury = pd.read_csv(
     data_dir / "Mercury1.3kV20RateFullSpectrum",
@@ -94,7 +94,7 @@ These datasets support:
 
 ## Fabry–Pérot Interferometer Images
 
-The `interferometer_1/` directory contains original experimental
+The `Interferometer_Images/` directory contains original experimental
 images acquired during the investigation of Zeeman splitting
 in the helium emission spectrum.
 
@@ -137,7 +137,7 @@ be loaded and visualized using Python:
 from pathlib import Path
 import matplotlib.pyplot as plt
 
-image_dir = Path("Data") / "interferometer_1"
+image_dir = Path("Data") / "Interferometer_Images"
 
 image = plt.imread(image_dir / "30G_0V_0I.bmp")
 
