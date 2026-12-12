@@ -83,21 +83,6 @@ Temperature readings and magnetic field measurements
 should be evaluated for anomalous values before combining
 datasets or performing numerical fits.
 
-## Data Provenance and Acknowledgments
-
-All measurements in this directory were acquired by another
-laboratory group and were generously shared with permission
-to supplement our experimental analysis.
-
-The files have been relabeled with the `extra_run` prefix
-to distinguish them from measurements acquired by our own
-laboratory group.
-
-These supplementary measurements are maintained separately
-to ensure transparent data provenance and appropriate
-attribution in the computational analysis and experimental
-presentation.
-
 ## Related Data
 
 - [Primary Experimental Runs](../Experimental_Runs/)
