@@ -4,26 +4,25 @@
 
 ## Overview
 
-This directory contains supplementary experimental measurements
-provided by another laboratory group, with permission, for
+This directory contains supplementary experimental measurements for
 the Semiconductor Hall Effect (SHE) experiment.
 
-These measurements supplement missing experimental data and
+These measurements are meant to supplement missing experimental data and
 extend the available range of sample currents and applied
 magnetic fields for the investigation of electrical transport
 properties in aluminum-doped germanium.
 
 ## Experimental Datasets
 
-| File | Acquisition Date | Median Absolute Current (µA) | Temperature Range (K) |
+| File | Median Absolute Current (µA) | Temperature Range (K) |
 |---|---|---:|---:|
-| `extra_run_1e-3.txt` | Aug. 29, 2023 | 379.75 | 96.02–349.15 |
-| `extra_run-1e-5.txt` | Aug. 28, 2023 | 10 | 95.99–351.55 |
-| `extra_run-1e-6.txt` | Aug. 25, 2023 | 1 | 96.01–351.80 |
-| `extra_run-1e4.txt` | Not recorded in file | 100 | — |
-| `extra_run-5e-4.txt` | Aug. 29, 2023 | 388.65 | 96.06–349.60 |
-| `extra_run-25e-6.txt` | Aug. 30, 2023 | 25 | 64.94–351.60 |
-| `extra_run-50e-6.txt` | Aug. 30, 2023 | 50 | 94.52–348.40 |
+| `extra_run_1e-3.txt` | 379.75 | 96.02–349.15 |
+| `extra_run-1e-5.txt` | 10 | 95.99–351.55 |
+| `extra_run-1e-6.txt` | 1 | 96.01–351.80 |
+| `extra_run-1e4.txt` | 100 | — |
+| `extra_run-5e-4.txt` | 388.65 | 96.06–349.60 |
+| `extra_run-25e-6.txt` | 25 | 64.94–351.60 |
+| `extra_run-50e-6.txt` | 50 | 94.52–348.40 |
 
 The reported current values are the median absolute values
 across the recorded current channels rather than the nominal
