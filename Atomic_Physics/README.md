@@ -59,11 +59,7 @@ Computational methods include:
 
 The Rydberg constant was determined using the relationship
 
-$$
-\frac{1}{\lambda_n}
-=
-R_H\left(\frac{1}{4}-\frac{1}{n^2}\right).
-$$
+$$\frac{1}{\lambda_n}=R_H\left(\frac{1}{4}-\frac{1}{n^2}\right).$$
 
 ### Zeeman Effect and Interferometric Analysis
 
